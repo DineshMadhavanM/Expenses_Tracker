@@ -1,0 +1,4 @@
+com\expenses\dao\ExpenseAppDAO.class
+com\expenses\util\DatabaseConnection.class
+com\expenses\gui\ExpenseAppGUI.class
+com\expenses\Main.class
